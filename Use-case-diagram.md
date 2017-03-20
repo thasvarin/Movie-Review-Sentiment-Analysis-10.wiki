@@ -1,0 +1,1 @@
+![](https://github.com/thasvarin/Movie-Review-Sentiment-Analysis-10/blob/master/17410437_10212869969886319_1196847594_n.jpg)
