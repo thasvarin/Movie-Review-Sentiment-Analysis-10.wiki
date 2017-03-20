@@ -17,7 +17,7 @@ and determine the next tasks we will produce are sequence diagram, use case diag
 2. Thasvarin Thovanich  (Ben) - Class Diagram
 3. Phan Thunyaphol      (Phan) - Review Git material
 
-### This week we have done for one kind of UML Class diagram by Thasvarin Thovanich
+So,This week we have done for one kind of UML Class diagram by Thasvarin Thovanich
 
 
 We've discussed about the class diagram that Thasvarin did and brainstorm to make it completed.
