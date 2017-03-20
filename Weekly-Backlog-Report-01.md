@@ -1,7 +1,9 @@
 **Burndownchart**
 ---
-**Activities **
-**Backlog Card**|**Date **|**Action**|**By**
+
+**Activities**
+
+  **Backlog Card**|**Date**|**Action**|**By**
 :-----:|:-----:|:-----:|:-----:
 Design Class diagram|19 Mar 17|Created in Backlog|Thasvarin Thvanich
 Design Use-Case Diagram|19 Mar 17|Created in Backlog|Phan Thunyaphol
