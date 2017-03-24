@@ -1,0 +1,1 @@
+![](https://github.com/thasvarin/Movie-Review-Sentiment-Analysis-10/blob/master/activity-diagram-group10-movie.png)
