@@ -1,5 +1,5 @@
 Activities
-***
+
 **Backlog**|**Date**|**Action**|**By**
 :-----:|:-----:|:-----:|:-----:
 Design Sequence diagram|20-Mar-17|Cretead in Backlog|Thasvarin Thovanich
