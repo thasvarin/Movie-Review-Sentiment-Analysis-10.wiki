@@ -12,7 +12,7 @@ Miss Thasvarin Thovanich
 Miss Chayanee Choopaiboon
 * Design activity diagram
 * Commited the initial activity diagram design in commit 9a50d5c
-* Roughly make API document part
+* Roughly make API document page
 ***
 Mr. Phan Thunyaphol
 * Design use case diagram
