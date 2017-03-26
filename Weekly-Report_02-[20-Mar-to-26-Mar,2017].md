@@ -1,0 +1,15 @@
+**Weekly Report [20/03/2017-26/03/2017]**
+> 
+This week, we did the meeting to analyze the project statement together to make all of us not misunderstanding the project. We designed the project as well as some diagrams in this week. We also initialized some codes of project and we continued to do an API document.
+***
+Miss Thasvarin Thovanich
+* Design sequence diagram
+* Commited the initial sequence diagram design in commit 41ebe96
+* Commited the initial use case diagram design that Phan made in commit 85068e7
+***
+Miss Chayanee Choopaiboon
+* Design activity diagram
+* Commited the initial activity diagram design in commit 9a50d5c
+***
+Mr. Phan Thunyaphol
+* Design use case diagram
