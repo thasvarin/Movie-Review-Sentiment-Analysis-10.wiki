@@ -6,6 +6,8 @@ Miss Thasvarin Thovanich
 * Design sequence diagram
 * Commited the initial sequence diagram design in commit 41ebe96
 * Commited the initial use case diagram design that Phan made in commit 85068e7
+* Commited the initial burndown chart first week in commit 34382b3  
+* Commited the initial burndown chart second week in commit 570b16c
 ***
 Miss Chayanee Choopaiboon
 * Design activity diagram
