@@ -1,16 +1,16 @@
 Burndownchart
 ---
-![](https://github.com/thasvarin/Movie-Review-Sentiment-Analysis-10/blob/master/backlog2.png) 
+![](https://github.com/thasvarin/Movie-Review-Sentiment-Analysis-10/blob/master/Burndown2.png)
 
 **Day**|**Sprint**|**Date**|**Add**|**Done**|**Remain**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-1|1|20-Mar-17|1|3|1
-2|1|21-Mar-17|0|0|1
-3|1|22-Mar-17|0|0|1
-4|1|23-Mar-17|0|0|1
-5|1|24-Mar-17|0|0|1
-6|1|25-Mar-17|1|0|2
-7|1|26-Mar-17|0|1|1 
+1|1|20-มี.ค.-17|1|3|0
+2|1|21-มี.ค.-17|0|0|0
+3|1|22-มี.ค.-17|0|0|0
+4|1|23-มี.ค.-17|0|0|0
+5|1|24-มี.ค.-17|0|0|0
+6|1|25-มี.ค.-17|1|0|1
+7|1|26-มี.ค.-17|0|1|0
 
 Activities
 
