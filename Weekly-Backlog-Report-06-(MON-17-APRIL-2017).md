@@ -1,5 +1,5 @@
-
-
+https://github.com/thasvarin/Movie-Review-Sentiment-Analysis-10/blob/master/backlog6.png
+----
 **Day**|**Sprint**|**Date**|**Add**|**Done**|**Remain**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 1|1| 17 April 2017|4|0|4
