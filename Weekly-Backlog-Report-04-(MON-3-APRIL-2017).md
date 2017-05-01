@@ -1,3 +1,4 @@
+![](https://github.com/thasvarin/Movie-Review-Sentiment-Analysis-10/blob/master/backlog4.png)
 --- 
 **Day**|**Sprint**|**Date**|**Add**|**Done**|**Remain**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
